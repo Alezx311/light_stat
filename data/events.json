@@ -8,8 +8,8 @@
       "method": "telegram",
       "url": "https://t.me/subgroups62",
       "channel": "subgroups62",
-      "lastMessageId": 29978,
-      "observedUntil": "2026-12-26T20:30:03.772Z"
+      "lastMessageId": 29988,
+      "observedUntil": "2026-12-26T23:55:44.730Z"
     }
   ],
   "points": [
@@ -24882,6 +24882,16 @@
     {"sourceId":"telegram:2229092931","pointId":"id_37","timestamp":"2026-12-26T19:32:57.000Z","state":"off","id":"29974"},
     {"sourceId":"telegram:2229092931","pointId":"id_415","timestamp":"2026-12-26T19:33:00.000Z","state":"off","id":"29975"},
     {"sourceId":"telegram:2229092931","pointId":"sg80","timestamp":"2026-12-26T19:33:00.000Z","state":"off","id":"29976"},
-    {"sourceId":"telegram:2229092931","pointId":"id_91","timestamp":"2026-12-26T20:27:54.000Z","state":"on","id":"29978"}
+    {"sourceId":"telegram:2229092931","pointId":"id_91","timestamp":"2026-12-26T20:27:54.000Z","state":"on","id":"29978"},
+    {"sourceId":"telegram:2229092931","pointId":"id_17","timestamp":"2026-12-26T22:41:24.000Z","state":"on","id":"29979"},
+    {"sourceId":"telegram:2229092931","pointId":"id_2315","timestamp":"2026-12-26T22:42:14.000Z","state":"on","id":"29980"},
+    {"sourceId":"telegram:2229092931","pointId":"sg50","timestamp":"2026-12-26T22:42:21.000Z","state":"on","id":"29981"},
+    {"sourceId":"telegram:2229092931","pointId":"sg80","timestamp":"2026-12-26T22:43:18.000Z","state":"on","id":"29982"},
+    {"sourceId":"telegram:2229092931","pointId":"id_37","timestamp":"2026-12-26T22:43:22.000Z","state":"on","id":"29983"},
+    {"sourceId":"telegram:2229092931","pointId":"id_14","timestamp":"2026-12-26T22:43:23.000Z","state":"on","id":"29984"},
+    {"sourceId":"telegram:2229092931","pointId":"id_27","timestamp":"2026-12-26T22:43:25.000Z","state":"on","id":"29985"},
+    {"sourceId":"telegram:2229092931","pointId":"id_33","timestamp":"2026-12-26T22:43:32.000Z","state":"on","id":"29986"},
+    {"sourceId":"telegram:2229092931","pointId":"id_415","timestamp":"2026-12-26T22:43:44.000Z","state":"on","id":"29987"},
+    {"sourceId":"telegram:2229092931","pointId":"sg40","timestamp":"2026-12-26T22:44:10.000Z","state":"on","id":"29988"}
   ]
 }
