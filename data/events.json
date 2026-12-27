@@ -8,8 +8,8 @@
       "method": "telegram",
       "url": "https://t.me/subgroups62",
       "channel": "subgroups62",
-      "lastMessageId": 30007,
-      "observedUntil": "2026-12-27T10:57:39.261Z"
+      "lastMessageId": 30028,
+      "observedUntil": "2026-12-27T17:16:41.336Z"
     }
   ],
   "points": [
@@ -24911,6 +24911,27 @@
     {"sourceId":"telegram:2229092931","pointId":"sg70","timestamp":"2026-12-27T10:34:45.000Z","state":"on","id":"30004"},
     {"sourceId":"telegram:2229092931","pointId":"sg30","timestamp":"2026-12-27T10:34:54.000Z","state":"on","id":"30005"},
     {"sourceId":"telegram:2229092931","pointId":"sg60","timestamp":"2026-12-27T10:35:12.000Z","state":"on","id":"30006"},
-    {"sourceId":"telegram:2229092931","pointId":"id_91","timestamp":"2026-12-27T10:46:14.000Z","state":"off","id":"30007"}
+    {"sourceId":"telegram:2229092931","pointId":"id_91","timestamp":"2026-12-27T10:46:14.000Z","state":"off","id":"30007"},
+    {"sourceId":"telegram:2229092931","pointId":"id_50","timestamp":"2026-12-27T13:36:28.000Z","state":"on","id":"30008"},
+    {"sourceId":"telegram:2229092931","pointId":"id_54","timestamp":"2026-12-27T13:36:40.000Z","state":"on","id":"30009"},
+    {"sourceId":"telegram:2229092931","pointId":"id_50","timestamp":"2026-12-27T13:50:29.000Z","state":"off","id":"30010"},
+    {"sourceId":"telegram:2229092931","pointId":"id_54","timestamp":"2026-12-27T13:50:29.000Z","state":"off","id":"30011"},
+    {"sourceId":"telegram:2229092931","pointId":"id_50","timestamp":"2026-12-27T15:08:05.000Z","state":"on","id":"30012"},
+    {"sourceId":"telegram:2229092931","pointId":"id_54","timestamp":"2026-12-27T15:08:14.000Z","state":"on","id":"30013"},
+    {"sourceId":"telegram:2229092931","pointId":"id_127","timestamp":"2026-12-27T15:08:22.000Z","state":"on","id":"30014"},
+    {"sourceId":"telegram:2229092931","pointId":"id_59","timestamp":"2026-12-27T15:08:23.000Z","state":"on","id":"30015"},
+    {"sourceId":"telegram:2229092931","pointId":"id_52","timestamp":"2026-12-27T15:08:58.000Z","state":"on","id":"30016"},
+    {"sourceId":"telegram:2229092931","pointId":"id_73","timestamp":"2026-12-27T15:09:46.000Z","state":"on","id":"30017"},
+    {"sourceId":"telegram:2229092931","pointId":"id_69","timestamp":"2026-12-27T16:03:43.000Z","state":"off","id":"30018"},
+    {"sourceId":"telegram:2229092931","pointId":"sg90","timestamp":"2026-12-27T16:03:55.000Z","state":"off","id":"30019"},
+    {"sourceId":"telegram:2229092931","pointId":"id_24","timestamp":"2026-12-27T16:03:55.000Z","state":"off","id":"30020"},
+    {"sourceId":"telegram:2229092931","pointId":"id_26","timestamp":"2026-12-27T16:03:55.000Z","state":"off","id":"30021"},
+    {"sourceId":"telegram:2229092931","pointId":"id_71","timestamp":"2026-12-27T16:03:55.000Z","state":"off","id":"30022"},
+    {"sourceId":"telegram:2229092931","pointId":"id_20","timestamp":"2026-12-27T16:04:00.000Z","state":"off","id":"30023"},
+    {"sourceId":"telegram:2229092931","pointId":"sg10","timestamp":"2026-12-27T16:04:53.000Z","state":"off","id":"30024"},
+    {"sourceId":"telegram:2229092931","pointId":"sg20","timestamp":"2026-12-27T16:05:21.000Z","state":"off","id":"30025"},
+    {"sourceId":"telegram:2229092931","pointId":"id_17","timestamp":"2026-12-27T16:05:58.000Z","state":"off","id":"30026"},
+    {"sourceId":"telegram:2229092931","pointId":"id_2315","timestamp":"2026-12-27T16:06:31.000Z","state":"off","id":"30027"},
+    {"sourceId":"telegram:2229092931","pointId":"sg50","timestamp":"2026-12-27T16:06:42.000Z","state":"off","id":"30028"}
   ]
 }
